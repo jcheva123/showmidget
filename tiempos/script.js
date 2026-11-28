@@ -1,11 +1,9 @@
 // == TIEMPOS APP (aislado) ==
 (() => {
   // ---------- CONFIG ----------
-  const BASES = [
-    'https://raw.githubusercontent.com/jcheva123/tiemposweb-2025/main/resultados',
-    'https://cdn.jsdelivr.net/gh/jcheva123/tiemposweb-2025@main/resultados',
-    'https://cdn.statically.io/gh/jcheva123/tiemposweb-2025/main/resultados'
-  ];
+  const REPO = 'jcheva123/tiemposweb-2025';
+  let resultsRevision;
+  let refreshing = false;
 
   const DEMO = new URLSearchParams(location.search).get('demo') === '1';
   const demoData = path => path === 'fechas.json' ? ['Fecha de ejemplo'] : path.endsWith('index.json') ? ['serie1','serie2','serie3','semifinal1','final'] : {results:[
@@ -48,33 +46,44 @@ function setStatus(_) { /* no-op, oculto cualquier rastro */ }
   const fmtDateTime = d => new Intl.DateTimeFormat('es-AR',{timeZone:'America/Argentina/Buenos_Aires',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(d);
 
   // ---------- HELPERS ----------
-  async function fetchJSON(path){
-    if(DEMO) return demoData(path);
-    const ts = Date.now();
-    for(const base of BASES){
-      const url = `${base}/${path}?ts=${ts}`;
-      try{
-        const r = await fetch(url, {cache:'no-store',signal:AbortSignal.timeout(8000)});
-        if(r.ok) return await r.json();
-      }catch{}
+  async function readJSON(url, timeout){
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeout);
+    try {
+      const response = await fetch(url, {cache:'no-store', signal:controller.signal});
+      if(!response.ok) throw new Error(`HTTP ${response.status}: ${url}`);
+      return {data:await response.json(), lastModified:response.headers.get('Last-Modified'), url};
+    } finally {
+      clearTimeout(timer);
     }
-    throw new Error(`fetch-failed: ${path}`);
+  }
+
+  async function findResultsRevision(){
+    const ref = `https://api.github.com/repos/${REPO}/git/ref/heads/main?ts=${Date.now()}`;
+    try {
+      const {data} = await readJSON(ref, 2500);
+      const sha = data.object?.sha;
+      if(/^[a-f0-9]{40}$/.test(sha)) return sha;
+    } catch {}
+    return 'main';
+  }
+
+  async function fetchJSON(path){
+    return (await fetchJSONWithMeta(path)).data;
   }
 
   async function fetchJSONWithMeta(path){
     if(DEMO) return {data:demoData(path),lastModified:null};
-    const ts = Date.now();
-    for(const base of BASES){
-      const url = `${base}/${path}?ts=${ts}`;
-      try{
-        const r = await fetch(url, {cache:'no-store',signal:AbortSignal.timeout(8000)});
-        if(!r.ok) continue;
-        const data = await r.json();
-        const lm = r.headers.get('Last-Modified');
-        return { data, lastModified: lm, url };
-      }catch{}
+    const revision = await (resultsRevision ??= findResultsRevision());
+    const raw = `https://raw.githubusercontent.com/${REPO}/${revision}/resultados/${path}`;
+    if(revision === 'main') return readJSON(`${raw}?ts=${Date.now()}`, 8000);
+
+    try {
+      return await readJSON(raw, 8000);
+    } catch {
+      // El espejo solo se usa con el mismo commit, nunca con una rama en caché.
+      return readJSON(`https://cdn.jsdelivr.net/gh/${REPO}@${revision}/resultados/${path}`, 8000);
     }
-    throw new Error(`fetch-failed: ${path}`);
   }
 
   const fechaSort = (a,b)=>{
@@ -237,9 +246,11 @@ function setStatus(_) { /* no-op, oculto cualquier rastro */ }
   // ---------- LOADERS ----------
   async function loadFechas(){
     const sel=document.querySelector('#fecha-select');
-    if(!sel) return;
+    if(!sel || refreshing) return;
+    refreshing = true;
     sel.innerHTML='<option value="">Cargando fechas…</option>';
     try{
+      if(!DEMO) resultsRevision = findResultsRevision();
       const raw = await fetchJSON('fechas.json');
       let fechas = normalizeFechas(raw);
       fechas = Array.from(new Set(fechas)).sort(fechaSort);
@@ -284,6 +295,8 @@ function setStatus(_) { /* no-op, oculto cualquier rastro */ }
       toast('No se pudieron cargar FECHAS.');
       sel.innerHTML='<option value="">No se pudieron cargar las fechas</option>';
       document.querySelector('#results tbody').innerHTML='<tr><td colspan="4" class="error">No pudimos consultar los resultados. Tocá Actualizar para reintentar.</td></tr>';
+    }finally{
+      refreshing = false;
     }
   }
 
@@ -371,13 +384,7 @@ function setStatus(_) { /* no-op, oculto cualquier rastro */ }
 
     const btn = document.querySelector('#update-btn');
     if(btn){
-      btn.addEventListener('click', async ()=>{
-        if(STATE.fecha){
-          await loadRaces(STATE.fecha, { autoPickLatest:true });
-        }else{
-          await loadFechas();
-        }
-      });
+      btn.addEventListener('click', loadFechas);
     }
 
     const search = document.querySelector('#results-search');
