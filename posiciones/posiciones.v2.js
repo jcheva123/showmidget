@@ -2,7 +2,7 @@
 const inscriptosSource = document.getElementById('tbl').dataset.inscriptos;
 const STATE = { rows: [], sortKey: 'pos', sortDir: 'asc', leader: null };
 
-function fmt(n){ if(n==null) return ''; return Number.isInteger(n)? String(n) : Number(n).toFixed(2); }
+function fmt(n){ if(n==null) return ''; return Number.isInteger(n)? String(n) : Number(n).toFixed(2).replace('.', ','); }
 function safe(s){ return (s==null?'':String(s)); }
 
 function nextSeasonNumber(pos){
@@ -38,7 +38,7 @@ function renderMeta(meta){
   if(!el) return;
   const parts = [];
   if (meta.fechas_cumplidas) parts.push(`Cumplidas ${meta.fechas_cumplidas} fechas`);
-  else if (meta.fecha_hasta) parts.push(`Cumplidas ${meta.fecha_hasta} fechas`);
+  else if (meta.fecha_hasta) parts.push((meta.fecha_hasta === 1 ? '1 fecha cumplida' : `Cumplidas ${meta.fecha_hasta} fechas`));
   if (meta.extracted_at_utc) parts.push(`Actualizado: ${meta.extracted_at_utc}`);
   parts.push('Var.: número próximo año vs. número actual');
   parts.push('17 retirado');
