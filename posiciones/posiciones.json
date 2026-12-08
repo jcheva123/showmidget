@@ -1,153 +1,477 @@
 {
   "meta": {
     "temporada": "2026/27",
-    "fecha_hasta": 1,
-    "source_url": "https://www.labrujula24.com/notas/2026/12/01/midgets-como-quedaron-las-posiciones-del-campeonato-despues-de-la-primera-fecha-n533538/"
+    "fecha_hasta": 2,
+    "source_url": "https://www.labrujula24.com/notas/2026/12/08/con-vallejos-en-lo-mas-alto-asi-estan-las-posiciones-del-estival-de-midgets-n534605/"
   },
   "standings": [
     {
       "pos": 1,
       "nombre": "Luciano Vallejos",
       "nro": 2,
-      "total": 26
+      "total": 48.75
     },
     {
       "pos": 2,
-      "nombre": "Joaquín Andrade",
-      "nro": 25,
-      "total": 22.75
+      "nombre": "Esteban Mancini",
+      "nro": 6,
+      "total": 41.25
     },
     {
       "pos": 3,
       "nombre": "Matías Oyola",
       "nro": 4,
-      "total": 19.75
+      "total": 34.25
     },
     {
       "pos": 4,
       "nombre": "Roy Altamirano",
       "nro": 3,
-      "total": 16
+      "total": 33
     },
     {
       "pos": 5,
-      "nombre": "Esteban Mancini",
-      "nro": 6,
-      "total": 15.25
+      "nombre": "Luciano Franchi",
+      "nro": 1,
+      "total": 28.25
     },
     {
       "pos": 6,
-      "nombre": "Juan Cruz Rodríguez",
-      "nro": 16,
-      "total": 15
+      "nombre": "Fernando Caputo",
+      "nro": 118,
+      "total": 23.5
     },
     {
       "pos": 7,
-      "nombre": "Agustín Pérez Meler",
-      "nro": 21,
-      "total": 15
+      "nombre": "Joaquín Andrade",
+      "nro": 25,
+      "total": 22.75
     },
     {
       "pos": 8,
-      "nombre": "Luciano Franchi",
-      "nro": 1,
-      "total": 14
+      "nombre": "Juan Todino",
+      "nro": 20,
+      "total": 22.25
     },
     {
       "pos": 9,
-      "nombre": "Juan Todino",
-      "nro": 20,
-      "total": 14
+      "nombre": "Lucas Grill",
+      "nro": 24,
+      "total": 20.75
     },
     {
       "pos": 10,
-      "nombre": "Carlos Puccinelli",
-      "nro": 10,
-      "total": 13.5
+      "nombre": "Ezequiel Roth",
+      "nro": 18,
+      "total": 20.5
     },
     {
       "pos": 11,
-      "nombre": "Braian Dupont",
-      "nro": 22,
-      "total": 12.5
+      "nombre": "Juan Cruz Rodríguez",
+      "nro": 16,
+      "total": 20
     },
     {
       "pos": 12,
-      "nombre": "Gonzalo Brezina",
-      "nro": 35,
-      "total": 11.75
+      "nombre": "Javier Rouaix",
+      "nro": 77,
+      "total": 19.5
     },
     {
       "pos": 13,
-      "nombre": "Ramiro Dailoff",
-      "nro": 48,
-      "total": 9
+      "nombre": "Braian Dupont",
+      "nro": 22,
+      "total": 19.25
     },
     {
       "pos": 14,
-      "nombre": "Matías Lastra Meler",
-      "nro": 103,
-      "total": 8
+      "nombre": "Carlos Puccinelli",
+      "nro": 10,
+      "total": 19
     },
     {
       "pos": 15,
-      "nombre": "Ezequiel Roth",
-      "nro": 18,
-      "total": 7.75
+      "nombre": "Agustín Pérez Meler",
+      "nro": 21,
+      "total": 18
     },
     {
       "pos": 16,
-      "nombre": "Eros Paglialunga",
-      "nro": 19,
-      "total": 7.75
+      "nombre": "Gonzalo Brezina",
+      "nro": 35,
+      "total": 17.25
     },
     {
       "pos": 17,
-      "nombre": "Kevin Altamirano",
-      "nro": 15,
-      "total": 7.5
+      "nombre": "Axel Garabán",
+      "nro": 121,
+      "total": 17
     },
     {
       "pos": 18,
-      "nombre": "Lucas Grill",
-      "nro": 24,
-      "total": 6.75
+      "nombre": "Rodrigo Zubeldia",
+      "nro": 46,
+      "total": 16.5
     },
     {
       "pos": 19,
-      "nombre": "Agustín Colaneri",
-      "nro": 11,
-      "total": 6.5
+      "nombre": "Martín Zabalegui",
+      "nro": 33,
+      "total": 14.75
     },
     {
       "pos": 20,
-      "nombre": "Nicolás Montanari",
-      "nro": 53,
-      "total": 6.5
+      "nombre": "Matías Lastra Meler",
+      "nro": 103,
+      "total": 13.25
     },
     {
       "pos": 21,
-      "nombre": "Cristian Napoli",
-      "nro": 131,
-      "total": 6.5
+      "nombre": "Sebastián Burgos",
+      "nro": 12,
+      "total": 12.25
     },
     {
       "pos": 22,
-      "nombre": "Fernando Saldamando",
-      "nro": 5,
-      "total": 6
+      "nombre": "Kevin Altamirano",
+      "nro": 15,
+      "total": 12
     },
     {
       "pos": 23,
-      "nombre": "Jonatan Resola",
-      "nro": 7,
-      "total": 6
+      "nombre": "Joaquín García",
+      "nro": 32,
+      "total": 11.5
     },
     {
       "pos": 24,
-      "nombre": "Sebastián Burgos",
-      "nro": 12,
+      "nombre": "Ramiro Dailoff",
+      "nro": 48,
+      "total": 11
+    },
+    {
+      "pos": 25,
+      "nombre": "Gustavo Cutini",
+      "nro": 29,
+      "total": 11
+    },
+    {
+      "pos": 26,
+      "nombre": "Rodrigo Perugini",
+      "nro": 101,
+      "total": 11
+    },
+    {
+      "pos": 27,
+      "nombre": "Eros Paglialunga",
+      "nro": 19,
+      "total": 10.75
+    },
+    {
+      "pos": 28,
+      "nombre": "Johnatan Resola",
+      "nro": 7,
+      "total": 10.25
+    },
+    {
+      "pos": 29,
+      "nombre": "Valentín Giordano",
+      "nro": 124,
+      "total": 10
+    },
+    {
+      "pos": 30,
+      "nombre": "Cristian Napoli",
+      "nro": 131,
+      "total": 9.5
+    },
+    {
+      "pos": 31,
+      "nombre": "Nicolás Montanari",
+      "nro": 53,
+      "total": 9
+    },
+    {
+      "pos": 32,
+      "nombre": "Agustín Colaneri",
+      "nro": 11,
+      "total": 8.75
+    },
+    {
+      "pos": 33,
+      "nombre": "Fernando Saldamando",
+      "nro": 5,
+      "total": 8.75
+    },
+    {
+      "pos": 34,
+      "nombre": "Numa Dailoff",
+      "nro": 137,
+      "total": 8.5
+    },
+    {
+      "pos": 35,
+      "nombre": "Luciano Torres",
+      "nro": 34,
+      "total": 8.5
+    },
+    {
+      "pos": 36,
+      "nombre": "Roberto Calahorra",
+      "nro": 149,
+      "total": 8.25
+    },
+    {
+      "pos": 37,
+      "nombre": "Joaquín Toledo",
+      "nro": 59,
+      "total": 7.5
+    },
+    {
+      "pos": 38,
+      "nombre": "Nicolás Macazaga",
+      "nro": 38,
+      "total": 7.5
+    },
+    {
+      "pos": 39,
+      "nombre": "Aarón Jaca",
+      "nro": 73,
+      "total": 7.25
+    },
+    {
+      "pos": 40,
+      "nombre": "Gastón Petracci",
+      "nro": 44,
+      "total": 7
+    },
+    {
+      "pos": 41,
+      "nombre": "Tobías Larregui",
+      "nro": 111,
+      "total": 7
+    },
+    {
+      "pos": 42,
+      "nombre": "Gabriel Schiebelbein",
+      "nro": 14,
+      "total": 6.75
+    },
+    {
+      "pos": 43,
+      "nombre": "Fernando Bonivardo",
+      "nro": 13,
+      "total": 6.5
+    },
+    {
+      "pos": 44,
+      "nombre": "Gastón Hock",
+      "nro": 66,
       "total": 6
+    },
+    {
+      "pos": 45,
+      "nombre": "Emiliano Capdevila",
+      "nro": 100,
+      "total": 6
+    },
+    {
+      "pos": 46,
+      "nombre": "Nehuén Dailoff",
+      "nro": 40,
+      "total": 5.75
+    },
+    {
+      "pos": 47,
+      "nombre": "Flavio Perugini",
+      "nro": 69,
+      "total": 5.5
+    },
+    {
+      "pos": 48,
+      "nombre": "Javier Rey",
+      "nro": 23,
+      "total": 5.25
+    },
+    {
+      "pos": 49,
+      "nombre": "Braian Madril",
+      "nro": 37,
+      "total": 5.25
+    },
+    {
+      "pos": 50,
+      "nombre": "Nahuel Semeraro",
+      "nro": 135,
+      "total": 5.25
+    },
+    {
+      "pos": 51,
+      "nombre": "Jorge Fritz",
+      "nro": 43,
+      "total": 5
+    },
+    {
+      "pos": 52,
+      "nombre": "Alan Renero",
+      "nro": 95,
+      "total": 5
+    },
+    {
+      "pos": 53,
+      "nombre": "Antonio Moyano",
+      "nro": 54,
+      "total": 4.5
+    },
+    {
+      "pos": 54,
+      "nombre": "Braian López",
+      "nro": 57,
+      "total": 4.5
+    },
+    {
+      "pos": 55,
+      "nombre": "Federico Brezina",
+      "nro": 106,
+      "total": 4.25
+    },
+    {
+      "pos": 56,
+      "nombre": "Nicolás Palma",
+      "nro": 88,
+      "total": 4.25
+    },
+    {
+      "pos": 57,
+      "nombre": "Juan Ignacio Calvo",
+      "nro": 87,
+      "total": 4
+    },
+    {
+      "pos": 58,
+      "nombre": "José María Calvo",
+      "nro": 91,
+      "total": 4
+    },
+    {
+      "pos": 59,
+      "nombre": "Ivano Bozetti",
+      "nro": 115,
+      "total": 4
+    },
+    {
+      "pos": 60,
+      "nombre": "Alihuen Marcos",
+      "nro": 122,
+      "total": 4
+    },
+    {
+      "pos": 61,
+      "nombre": "Juan Manuel Andrada",
+      "nro": 133,
+      "total": 4
+    },
+    {
+      "pos": 62,
+      "nombre": "Juan Pablo Bray",
+      "nro": 45,
+      "total": 3.75
+    },
+    {
+      "pos": 63,
+      "nombre": "Manuel Donadio",
+      "nro": 113,
+      "total": 3.75
+    },
+    {
+      "pos": 64,
+      "nombre": "Valentín Tartuferi",
+      "nro": 132,
+      "total": 3.75
+    },
+    {
+      "pos": 65,
+      "nombre": "Agustín Ausili",
+      "nro": 39,
+      "total": 3.5
+    },
+    {
+      "pos": 66,
+      "nombre": "Martín Becchio",
+      "nro": 72,
+      "total": 3.25
+    },
+    {
+      "pos": 67,
+      "nombre": "Lautaro Ford",
+      "nro": 75,
+      "total": 3.25
+    },
+    {
+      "pos": 68,
+      "nombre": "Fabio Pérez",
+      "nro": 98,
+      "total": 3.25
+    },
+    {
+      "pos": 69,
+      "nombre": "Kevin Jacob",
+      "nro": 129,
+      "total": 3.25
+    },
+    {
+      "pos": 70,
+      "nombre": "Juan Pablo Schiel",
+      "nro": 99,
+      "total": 3
+    },
+    {
+      "pos": 71,
+      "nombre": "Leandro Baeza",
+      "nro": 114,
+      "total": 3
+    },
+    {
+      "pos": 72,
+      "nombre": "Facundo Ovejero",
+      "nro": 55,
+      "total": 2.75
+    },
+    {
+      "pos": 73,
+      "nombre": "Marcelo Ausili",
+      "nro": 47,
+      "total": 2.25
+    },
+    {
+      "pos": 74,
+      "nombre": "Albano Fabbi",
+      "nro": 139,
+      "total": 2.25
+    },
+    {
+      "pos": 75,
+      "nombre": "Daniel Burdiles",
+      "nro": 107,
+      "total": 2
+    },
+    {
+      "pos": 76,
+      "nombre": "Lucas Blanc",
+      "nro": 141,
+      "total": 1.75
+    },
+    {
+      "pos": 77,
+      "nombre": "Santiago Aman",
+      "nro": 97,
+      "total": 0.5
+    },
+    {
+      "pos": 78,
+      "nombre": "Gustavo González",
+      "nro": 158,
+      "total": 0.5
     }
   ]
 }
