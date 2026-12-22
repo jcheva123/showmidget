@@ -1,153 +1,649 @@
 {
   "meta": {
     "temporada": "2026/27",
-    "fecha_hasta": 3,
-    "source_url": "https://www.labrujula24.com/notas/2026/12/15/el-estival-de-midgets-va-tomando-forma-mira-como-esta-el-campeonato-n535615/"
+    "fecha_hasta": 4,
+    "fecha_anterior": 3
   },
   "standings": [
     {
       "pos": 1,
-      "nombre": "Luciano Vallejos",
-      "nro": 2,
-      "total": 65.5
+      "nro": 1,
+      "nombre": "FRANCHI Luciano",
+      "total": 75.25,
+      "posAnterior": 2,
+      "totalAnterior": 54.25
     },
     {
       "pos": 2,
-      "nombre": "Luciano Franchi",
-      "nro": 1,
-      "total": 54.25
+      "nro": 3,
+      "nombre": "ALTAMIRANO Roy",
+      "total": 72.5,
+      "posAnterior": 3,
+      "totalAnterior": 47.5
     },
     {
       "pos": 3,
-      "nombre": "Roy Altamirano",
-      "nro": 3,
-      "total": 47.5
+      "nro": 2,
+      "nombre": "VALLEJOS Luciano",
+      "total": 71,
+      "posAnterior": 1,
+      "totalAnterior": 65.5
     },
     {
       "pos": 4,
-      "nombre": "Esteban Mancini",
-      "nro": 6,
-      "total": 47.25
+      "nro": 16,
+      "nombre": "RODRIGUEZ Juan Cruz",
+      "total": 65.5,
+      "posAnterior": 5,
+      "totalAnterior": 43
     },
     {
       "pos": 5,
-      "nombre": "Juan Cruz Rodríguez",
-      "nro": 16,
-      "total": 43
+      "nro": 6,
+      "nombre": "MANCINI Esteban",
+      "total": 63.25,
+      "posAnterior": 4,
+      "totalAnterior": 47.25
     },
     {
       "pos": 6,
-      "nombre": "Matías Oyola",
       "nro": 4,
-      "total": 42.5
+      "nombre": "OYOLA Matias Sebastian",
+      "total": 56,
+      "posAnterior": 6,
+      "totalAnterior": 42.5
     },
     {
       "pos": 7,
-      "nombre": "Juan Todino",
-      "nro": 20,
-      "total": 40.25
+      "nro": 118,
+      "nombre": "CAPUTO Fernando",
+      "total": 47.75,
+      "posAnterior": 9,
+      "totalAnterior": 35.25
     },
     {
       "pos": 8,
-      "nombre": "Ezequiel Roth",
-      "nro": 18,
-      "total": 40
+      "nro": 20,
+      "nombre": "TODINO Juan",
+      "total": 46.75,
+      "posAnterior": 7,
+      "totalAnterior": 40.25
     },
     {
       "pos": 9,
-      "nombre": "Fernando Caputo",
-      "nro": 118,
-      "total": 35.25
+      "nro": 18,
+      "nombre": "ROTH Ezequiel",
+      "total": 46.25,
+      "posAnterior": 8,
+      "totalAnterior": 40
     },
     {
       "pos": 10,
-      "nombre": "Gonzalo Brezina",
-      "nro": 35,
-      "total": 31.75
+      "nro": 22,
+      "nombre": "DUPONT Braian",
+      "total": 37.5,
+      "posAnterior": 15,
+      "totalAnterior": 23.25
     },
     {
       "pos": 11,
-      "nombre": "Joaquín Andrade",
       "nro": 25,
-      "total": 29.25
+      "nombre": "ANDRADE Joaquin",
+      "total": 37.25,
+      "posAnterior": 11,
+      "totalAnterior": 29.25
     },
     {
       "pos": 12,
-      "nombre": "Kevin Altamirano",
-      "nro": 15,
-      "total": 26
+      "nro": 35,
+      "nombre": "BREZINA Gonzalo",
+      "total": 37,
+      "posAnterior": 10,
+      "totalAnterior": 31.75
     },
     {
       "pos": 13,
-      "nombre": "Lucas Grill",
-      "nro": 24,
-      "total": 26
+      "nro": 15,
+      "nombre": "ALTAMIRANO Kevin",
+      "total": 36,
+      "posAnterior": 12,
+      "totalAnterior": 26
     },
     {
       "pos": 14,
-      "nombre": "Agustín Pérez Meler",
-      "nro": 21,
-      "total": 25
+      "nro": 137,
+      "nombre": "DAILOFF Numa",
+      "total": 34.75,
+      "posAnterior": 21,
+      "totalAnterior": 20.75
     },
     {
       "pos": 15,
-      "nombre": "Braian Dupont",
-      "nro": 22,
-      "total": 23.25
+      "nro": 121,
+      "nombre": "AXEL GARABAN",
+      "total": 32,
+      "posAnterior": 19,
+      "totalAnterior": 21
     },
     {
       "pos": 16,
-      "nombre": "Carlos Puccinelli",
-      "nro": 10,
-      "total": 22.75
+      "nro": 24,
+      "nombre": "GRILL Lucas",
+      "total": 31.5,
+      "posAnterior": 13,
+      "totalAnterior": 26
     },
     {
       "pos": 17,
-      "nombre": "Javier Rouaix",
-      "nro": 77,
-      "total": 22.5
+      "nro": 5,
+      "nombre": "SALDAMANDO Fernando",
+      "total": 30,
+      "posAnterior": 35,
+      "totalAnterior": 12.25
     },
     {
       "pos": 18,
-      "nombre": "Nicolás Montanari",
       "nro": 53,
-      "total": 21.5
+      "nombre": "MONTANARI Nicolas",
+      "total": 28.5,
+      "posAnterior": 18,
+      "totalAnterior": 21.5
     },
     {
       "pos": 19,
-      "nombre": "Axel Garabán",
-      "nro": 121,
-      "total": 21
+      "nro": 10,
+      "nombre": "PUCCINELLI Carlos",
+      "total": 28,
+      "posAnterior": 16,
+      "totalAnterior": 22.75
     },
     {
       "pos": 20,
-      "nombre": "Matías Lastra Meler",
-      "nro": 103,
-      "total": 21
+      "nro": 21,
+      "nombre": "PEREZ MELER Agustin",
+      "total": 27.5,
+      "posAnterior": 14,
+      "totalAnterior": 25
     },
     {
       "pos": 21,
-      "nombre": "Numa Dailoff",
-      "nro": 137,
-      "total": 20.75
+      "nro": 77,
+      "nombre": "ROUAIX Javier",
+      "total": 26.75,
+      "posAnterior": 17,
+      "totalAnterior": 22.5
     },
     {
       "pos": 22,
-      "nombre": "Sebastián Burgos",
-      "nro": 12,
-      "total": 19
+      "nro": 44,
+      "nombre": "PETRACCI Gaston",
+      "total": 25.75,
+      "posAnterior": 28,
+      "totalAnterior": 14.5
     },
     {
       "pos": 23,
-      "nombre": "Rodrigo Zubeldia",
-      "nro": 46,
-      "total": 18.75
+      "nro": 12,
+      "nombre": "BURGOS Sebastian",
+      "total": 25.25,
+      "posAnterior": 22,
+      "totalAnterior": 19
     },
     {
       "pos": 24,
-      "nombre": "Nehuén Dailoff",
       "nro": 40,
-      "total": 18.25
+      "nombre": "DAILOFF Nehuen",
+      "total": 24.75,
+      "posAnterior": 24,
+      "totalAnterior": 18.25
+    },
+    {
+      "pos": 25,
+      "nro": 103,
+      "nombre": "LASTRA MELER Matias",
+      "total": 24.5,
+      "posAnterior": 20,
+      "totalAnterior": 21
+    },
+    {
+      "pos": 26,
+      "nro": 46,
+      "nombre": "ZUBELDIA Rodrigo",
+      "total": 24.25,
+      "posAnterior": 23,
+      "totalAnterior": 18.75
+    },
+    {
+      "pos": 27,
+      "nro": 7,
+      "nombre": "RESOLA Johnatan",
+      "total": 24.25,
+      "posAnterior": 26,
+      "totalAnterior": 16.75
+    },
+    {
+      "pos": 28,
+      "nro": 100,
+      "nombre": "CAPDEVILLA Emiliano",
+      "total": 22.25,
+      "posAnterior": 38,
+      "totalAnterior": 11
+    },
+    {
+      "pos": 29,
+      "nro": 11,
+      "nombre": "COLANERI Agustin",
+      "total": 21.75,
+      "posAnterior": 49,
+      "totalAnterior": 8.75
+    },
+    {
+      "pos": 30,
+      "nro": 19,
+      "nombre": "PAGLIALUNGA Eros",
+      "total": 19.75,
+      "posAnterior": 25,
+      "totalAnterior": 17
+    },
+    {
+      "pos": 31,
+      "nro": 32,
+      "nombre": "GARCIA Joaquin",
+      "total": 18,
+      "posAnterior": 36,
+      "totalAnterior": 11.5
+    },
+    {
+      "pos": 32,
+      "nro": 29,
+      "nombre": "CUTINI Gustavo",
+      "total": 18,
+      "posAnterior": 33,
+      "totalAnterior": 13
+    },
+    {
+      "pos": 33,
+      "nro": 48,
+      "nombre": "DAILOFF Ramiro",
+      "total": 17.75,
+      "posAnterior": 32,
+      "totalAnterior": 13.5
+    },
+    {
+      "pos": 34,
+      "nro": 13,
+      "nombre": "BONIVARDO Fernando",
+      "total": 17.75,
+      "posAnterior": 30,
+      "totalAnterior": 14
+    },
+    {
+      "pos": 35,
+      "nro": 37,
+      "nombre": "MADRIL Braian",
+      "total": 16.75,
+      "posAnterior": 41,
+      "totalAnterior": 10.5
+    },
+    {
+      "pos": 36,
+      "nro": 101,
+      "nombre": "PERUGINI Rodrigo",
+      "total": 15.5,
+      "posAnterior": 31,
+      "totalAnterior": 13.75
+    },
+    {
+      "pos": 37,
+      "nro": 33,
+      "nombre": "ZABALEGUI Martin",
+      "total": 14.75,
+      "posAnterior": 27,
+      "totalAnterior": 14.75
+    },
+    {
+      "pos": 38,
+      "nro": 124,
+      "nombre": "GIORDANO Valentin",
+      "total": 14.75,
+      "posAnterior": 34,
+      "totalAnterior": 13
+    },
+    {
+      "pos": 39,
+      "nro": 23,
+      "nombre": "REY Javier",
+      "total": 14.5,
+      "posAnterior": 43,
+      "totalAnterior": 10
+    },
+    {
+      "pos": 40,
+      "nro": 131,
+      "nombre": "NAPOLI Cristian",
+      "total": 14.25,
+      "posAnterior": 29,
+      "totalAnterior": 14.25
+    },
+    {
+      "pos": 41,
+      "nro": 69,
+      "nombre": "PERUGINI Flavio",
+      "total": 14.25,
+      "posAnterior": 46,
+      "totalAnterior": 9.75
+    },
+    {
+      "pos": 42,
+      "nro": 73,
+      "nombre": "JACA Aaron",
+      "total": 14,
+      "posAnterior": 37,
+      "totalAnterior": 11.25
+    },
+    {
+      "pos": 43,
+      "nro": 149,
+      "nombre": "CALAHORRA Roberto",
+      "total": 13.5,
+      "posAnterior": 40,
+      "totalAnterior": 10.5
+    },
+    {
+      "pos": 44,
+      "nro": 14,
+      "nombre": "SCHIEBELBEIN Gabriel",
+      "total": 12.5,
+      "posAnterior": 45,
+      "totalAnterior": 9.75
+    },
+    {
+      "pos": 45,
+      "nro": 45,
+      "nombre": "BRAY Juan P",
+      "total": 12.5,
+      "posAnterior": 47,
+      "totalAnterior": 9.5
+    },
+    {
+      "pos": 46,
+      "nro": 88,
+      "nombre": "PALMA Nicolas",
+      "total": 12.5,
+      "posAnterior": 51,
+      "totalAnterior": 8.75
+    },
+    {
+      "pos": 47,
+      "nro": 38,
+      "nombre": "MACAZAGA Nicolas",
+      "total": 12.25,
+      "posAnterior": 39,
+      "totalAnterior": 10.5
+    },
+    {
+      "pos": 48,
+      "nro": 34,
+      "nombre": "TORRES Luciano",
+      "total": 12.25,
+      "posAnterior": 44,
+      "totalAnterior": 10
+    },
+    {
+      "pos": 49,
+      "nro": 66,
+      "nombre": "HOCK Gaston",
+      "total": 12,
+      "posAnterior": 48,
+      "totalAnterior": 9
+    },
+    {
+      "pos": 50,
+      "nro": 59,
+      "nombre": "TOLEDO Joaquin",
+      "total": 11.5,
+      "posAnterior": 42,
+      "totalAnterior": 10
+    },
+    {
+      "pos": 51,
+      "nro": 57,
+      "nombre": "LOPEZ Braian",
+      "total": 11.5,
+      "posAnterior": 53,
+      "totalAnterior": 8.25
+    },
+    {
+      "pos": 52,
+      "nro": 87,
+      "nombre": "CALVO Juan Ignacio",
+      "total": 11,
+      "posAnterior": 50,
+      "totalAnterior": 8.75
+    },
+    {
+      "pos": 53,
+      "nro": 111,
+      "nombre": "LARREGUI Tobias",
+      "total": 8.5,
+      "posAnterior": 52,
+      "totalAnterior": 8.5
+    },
+    {
+      "pos": 54,
+      "nro": 122,
+      "nombre": "MARCOS Alihuen",
+      "total": 8.5,
+      "posAnterior": 58,
+      "totalAnterior": 6.5
+    },
+    {
+      "pos": 55,
+      "nro": 158,
+      "nombre": "GONZALEZ Gustavo",
+      "total": 8,
+      "posAnterior": 78,
+      "totalAnterior": 2.75
+    },
+    {
+      "pos": 56,
+      "nro": 133,
+      "nombre": "ANDRADA Juan Manuel",
+      "total": 8,
+      "posAnterior": 54,
+      "totalAnterior": 8
+    },
+    {
+      "pos": 57,
+      "nro": 80,
+      "nombre": "PALLOTTI Ivan",
+      "total": 7.5,
+      "posAnterior": 59,
+      "totalAnterior": 5.75
+    },
+    {
+      "pos": 58,
+      "nro": 39,
+      "nombre": "AUSILI Agustin",
+      "total": 7.25,
+      "posAnterior": 60,
+      "totalAnterior": 5.75
+    },
+    {
+      "pos": 59,
+      "nro": 75,
+      "nombre": "FORD Lautaro",
+      "total": 7.25,
+      "posAnterior": 63,
+      "totalAnterior": 5.25
+    },
+    {
+      "pos": 60,
+      "nro": 113,
+      "nombre": "DONADIO Manuel",
+      "total": 7.25,
+      "posAnterior": 61,
+      "totalAnterior": 5.75
+    },
+    {
+      "pos": 61,
+      "nro": 43,
+      "nombre": "FRITZ Jorge",
+      "total": 7,
+      "posAnterior": 62,
+      "totalAnterior": 5.5
+    },
+    {
+      "pos": 62,
+      "nro": 97,
+      "nombre": "AMAN Santiago",
+      "total": 7,
+      "posAnterior": 79,
+      "totalAnterior": 2.25
+    },
+    {
+      "pos": 63,
+      "nro": 106,
+      "nombre": "BREZINA Federico",
+      "total": 7,
+      "posAnterior": 69,
+      "totalAnterior": 4.25
+    },
+    {
+      "pos": 64,
+      "nro": 135,
+      "nombre": "SEMERARO Nahuel",
+      "total": 7,
+      "posAnterior": 55,
+      "totalAnterior": 7
+    },
+    {
+      "pos": 65,
+      "nro": 54,
+      "nombre": "MOYANO Antonio",
+      "total": 6.75,
+      "posAnterior": 56,
+      "totalAnterior": 6.75
+    },
+    {
+      "pos": 66,
+      "nro": 55,
+      "nombre": "OVEJERO Facundo",
+      "total": 6.75,
+      "posAnterior": 77,
+      "totalAnterior": 3.25
+    },
+    {
+      "pos": 67,
+      "nro": 95,
+      "nombre": "RENERO Alan",
+      "total": 6.75,
+      "posAnterior": 57,
+      "totalAnterior": 6.75
+    },
+    {
+      "pos": 68,
+      "nro": 98,
+      "nombre": "PEREZ Fabio",
+      "total": 6.75,
+      "posAnterior": 66,
+      "totalAnterior": 4.75
+    },
+    {
+      "pos": 69,
+      "nro": 115,
+      "nombre": "BOZETTI Ivano",
+      "total": 6.5,
+      "posAnterior": 68,
+      "totalAnterior": 4.5
+    },
+    {
+      "pos": 70,
+      "nro": 60,
+      "nombre": "RAZQUIN Gonzalo",
+      "total": 6,
+      "posAnterior": 70,
+      "totalAnterior": 4
+    },
+    {
+      "pos": 71,
+      "nro": 107,
+      "nombre": "BURDILES Daniel",
+      "total": 5.5,
+      "posAnterior": 73,
+      "totalAnterior": 3.75
+    },
+    {
+      "pos": 72,
+      "nro": 114,
+      "nombre": "BAEZA Leandro",
+      "total": 5.25,
+      "posAnterior": 76,
+      "totalAnterior": 3.5
+    },
+    {
+      "pos": 73,
+      "nro": 99,
+      "nombre": "SCHIEL Juan Pablo",
+      "total": 5,
+      "posAnterior": 67,
+      "totalAnterior": 4.5
+    },
+    {
+      "pos": 74,
+      "nro": 129,
+      "nombre": "JACOB Kevin",
+      "total": 5,
+      "posAnterior": 64,
+      "totalAnterior": 5
+    },
+    {
+      "pos": 75,
+      "nro": 72,
+      "nombre": "BECCHIO Martin",
+      "total": 4.75,
+      "posAnterior": 65,
+      "totalAnterior": 4.75
+    },
+    {
+      "pos": 76,
+      "nro": 47,
+      "nombre": "AUSILI Marcelo",
+      "total": 4.5,
+      "posAnterior": 71,
+      "totalAnterior": 4
+    },
+    {
+      "pos": 77,
+      "nro": 91,
+      "nombre": "CALVO Jose Maria",
+      "total": 4.5,
+      "posAnterior": 72,
+      "totalAnterior": 4
+    },
+    {
+      "pos": 78,
+      "nro": 139,
+      "nombre": "FABBI Albano",
+      "total": 4.25,
+      "posAnterior": 75,
+      "totalAnterior": 3.75
+    },
+    {
+      "pos": 79,
+      "nro": 132,
+      "nombre": "TANTUFERI Valentin",
+      "total": 3.75,
+      "posAnterior": 74,
+      "totalAnterior": 3.75
+    },
+    {
+      "pos": 80,
+      "nro": 141,
+      "nombre": "BLANC Lucas",
+      "total": 2.25,
+      "posAnterior": 80,
+      "totalAnterior": 2.25
     }
   ]
 }
